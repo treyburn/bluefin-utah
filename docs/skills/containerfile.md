@@ -343,7 +343,11 @@ ostree-libs from the factory (`[parity]`, `[factory].parity`) until
 Hummingbird ships 2026.7. The `boot.automount.d` stopgap from #1823 is gone:
 `just upgrade-lifecycle` with the 150 s idle passed on an image with ostree
 2026.7 and no drop-in (#1853). Do not reintroduce a mask or condition on
-`boot.automount`; composefs boots mount the ESP there.
+`boot.automount` in the installed image; composefs boots mount the ESP there.
+The live ISO is the exception and keeps its
+`iso/raw/src/usr/lib/systemd/system/boot.automount.d/50-utah-live.conf`: the
+medium must not mount its own `/boot`, and `tests/test_image_installer.py`
+requires the drop-in on the live image.
 
 ## Flavor-only files
 
