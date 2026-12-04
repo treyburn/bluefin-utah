@@ -1,0 +1,15 @@
+== 14:52:04 other
+Guest has not initialized the display (yet).
+
+== 14:52:06 other
+
+== 14:52:07 grub
+GRUB version 2.12
+
+Utah Live (try or install)
+Bluefin Wersion: test ing-20261204-1fb9cca)
+UEFI Firmware Settings
+
+Use the 4 and ¥ keys to select uhich entry is highlighted.
+Press enter to boot the selected 0S, “e’ to edit the conmands before booting or “c’ for a command-line. ESC to return previous menu.
+

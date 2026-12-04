@@ -1,0 +1,6 @@
+{
+  "source_sha": "1fb9ccaa262d978b716fad909254a0b040817209",
+  "e2e_run": "47346512194",
+  "image": "ghcr.io/projectbluefin/utah@sha256:950a205f50040871f96c50dc878548f66cb61dd70c64b3a001b1cc83c1687567",
+  "installer": "gnome-setup"
+}

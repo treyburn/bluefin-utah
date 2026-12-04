@@ -1,0 +1,120 @@
+==> 2026-12-04T14:55:37+00:00 Utah post-install for /dev/vdb started
+==> Target ESP=/dev/vdb1 boot=/dev/vdb2 root=/dev/vdb3 (medium /dev/vda)
+	tpm2-hash-pcrs:   7
+	tpm2-pcr-bank:    sha256
+	tpm2-pubkey:
+	            (null)
+	tpm2-pubkey-pcrs: 
+	tpm2-pin:         false
+	tpm2-pcrlock:     false
+	tpm2-salt:        false
+	tpm2-srk:         true
+	tpm2-pcrlock-nv:  false
+	tpm2-policy-hash:
+	            8c 3d 9b 87 d9 b8 f1 ba ba be ab d7 0d cb d3 e3
+	            a3 4c c2 a8 5f 70 02 db 5e 28 2f 48 bd ee 16 17
+	tpm2-blob:  00 9e 00 20 a3 ee eb 54 8c 34 ee 7a 2b 77 fb c5
+	            5a e4 b1 43 cf f4 b9 27 d5 5f 56 e7 2f 50 a6 a9
+	            1e 8f 9f 95 00 10 5a c0 e8 18 81 5d 1a 36 1d cf
+	            1d 98 0f 6d 59 2f 73 d3 eb 71 84 3f e5 00 7d 4b
+	            ad 35 5f 9f 45 0f b3 f3 9b 5a 75 04 78 63 6d 38
+	            32 d3 a8 5e 3e f0 bf 53 89 63 c4 69 df 82 0e f9
+	            0c 24 7e c2 e1 65 e1 0f aa 68 f0 d6 58 fa 6b bb
+	            49 cd d3 83 46 a4 60 58 8c e9 09 82 f0 e4 fb d8
+	            9d b6 4e 84 84 18 1e a8 a1 97 77 50 57 43 6f 9c
+	            26 d2 6b bd 20 50 2d a3 cf 61 94 66 47 df 7e 4f
+	            00 4e 00 08 00 0b 00 00 04 12 00 20 8c 3d 9b 87
+	            d9 b8 f1 ba ba be ab d7 0d cb d3 e3 a3 4c c2 a8
+	            5f 70 02 db 5e 28 2f 48 bd ee 16 17 00 10 00 20
+	            e9 73 8f de 83 c4 c0 4c c3 0f 15 05 d7 f9 ad d7
+	            15 f9 75 d1 45 d6 20 3b 0f f6 ca 90 15 52 e4 2c
+	Keyslot:    1
+Digests:
+  0: pbkdf2
+	Hash:       sha256
+	Iterations: 261620
+	Salt:       
+ee 
+dc 
+60 
+d9 
+01 
+67 
+59 
+a6 
+a7 
+4f 
+32 
+d0 
+59 
+a1 
+4a 
+43 
+	            
+5f 
+9e 
+f4 
+5f 
+20 
+c1 
+42 
+e9 
+96 
+66 
+53 
+7d 
+30 
+ad 
+bd 
+77 
+	Digest:     
+a2 
+ea 
+32 
+8d 
+07 
+0e 
+eb 
+ef 
+40 
+d9 
+c5 
+01 
+25 
+8e 
+23 
+cb 
+	            
+a3 
+54 
+13 
+d7 
+29 
+ea 
+fb 
+8c 
+47 
+66 
+e2 
+43 
+8c 
+a4 
+2f 
+68 
+Command successful.
+==> root is LUKS2 e05be685-3bef-4551-898f-ecf83a66da36 (TPM2 token: 1)
+==> /dev/vdb1 (vfat): C700-910E -> B681-99A2
+e2fsck 1.47.4 (6-Mar-2025)
+==> /dev/vdb2 (ext4): 9423410c-78f3-4a2b-9038-e2da066a20c8 -> b843efd3-9d72-4fb3-a262-365f06765d0b
+==> /dev/mapper/utah-install-root-13353 (btrfs): e70d18a7-7038-44e1-93b8-0b527d9f1c1e -> 5148e429-15e1-4d41-b8a2-4a0ddc149b16
+==> deployments: state/deploy/004a62af50ad3729bbf147c1c21a16660829a4b7de3c39011a30da27c731f0bcf5aaa849bba70e79e7b25dcaff3b8b71b85ba53a1dc1973103559d4d624fd814
+==> rewrote e70d18a7-7038-44e1-93b8-0b527d9f1c1e in boot/loader/entries/bootc_hummingbird-20251124-1.conf
+==> rewrote e70d18a7-7038-44e1-93b8-0b527d9f1c1e in boot/loader/entries/utah-live.conf
+==> rewrote 9423410c-78f3-4a2b-9038-e2da066a20c8 in boot/loader/entries/bootc_hummingbird-20251124-1.conf
+==> rewrote 9423410c-78f3-4a2b-9038-e2da066a20c8 in boot/loader/entries/utah-live.conf
+==> rewrote 9423410c-78f3-4a2b-9038-e2da066a20c8 in boot/grub2/bootuuid.cfg
+==> rewrote 9423410c-78f3-4a2b-9038-e2da066a20c8 in efi/EFI/fedora/bootuuid.cfg
+==> boot entry bootc_hummingbird-20251124-1.conf: root=UUID=5148e429-15e1-4d41-b8a2-4a0ddc149b16 rootflags=subvol=/ rw boot=UUID=b843efd3-9d72-4fb3-a262-365f06765d0b rhgb quiet composefs.digest=v1-sha512-12:004a62af50ad3729bbf147c1c21a16660829a4b7de3c39011a30da27c731f0bcf5aaa849bba70e79e7b25dcaff3b8b71b85ba53a1dc1973103559d4d624fd814 systemd.mount-extra=UUID=b843efd3-9d72-4fb3-a262-365f06765d0b:/boot:auto:ro console=tty1 console=ttyS0,115200n8 plymouth.ignore-serial-consoles zswap.enabled=1 zswap.compressor=zstd zswap.max_pool_percent=20 zswap.shrinker_enabled=1 rd.luks.uuid=e05be685-3bef-4551-898f-ecf83a66da36 rd.luks.options=e05be685-3bef-4551-898f-ecf83a66da36=tpm2-device=auto,discard
+==> root filesystem grown: 47G
+==> firmware boot entry: Utah -> /EFI/fedora/shimx64.efi
+==> Utah post-install for /dev/vdb finished in 9s
