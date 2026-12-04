@@ -46,8 +46,10 @@ The cadence is RFC'd in #336. What runs today:
   nothing is released. Otherwise it releases only when `:stable` last moved
   more than seven days ago. Before any scheduled release, the check reads
   published rollback audits and skips the release when one records a current
-  `:testing` digest as rolled back for its flavor since the last retag. An
-  unreadable audit history fails the check. Each skip has a `::notice`.
+  `:testing` digest as rolled back for its flavor since the last retag. The
+  audit is published before the rollback copies anything, so a copy that fails
+  partway still leaves the hold recorded. An unreadable audit history fails the
+  check. Each skip has a `::notice`.
   The gates below still decide whether `:testing` passes.
   "Last moved" is the completion of the reusable release's `Promote
   digests to target tags` step in the newest `execute-release.yml` run that

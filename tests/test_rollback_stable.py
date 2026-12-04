@@ -125,6 +125,19 @@ else:
             self.assertNotEqual(result.returncode, 0)
             self.assertNotIn('"copy"', (root / "calls").read_text())
 
+    def test_audit_prerelease_is_published_before_any_registry_copy(self):
+        # The scheduled check finds a rollback only through its audit
+        # prerelease, so publishing it after the copies would leave a copy
+        # that fails partway invisible and let :testing return.
+        workflow = yaml.safe_load((ROOT / ".github/workflows/rollback-stable.yml").read_text())
+        steps = workflow["jobs"]["rollback"]["steps"]
+        names = [step.get("name") for step in steps]
+        audit = steps[names.index("Record audit prerelease")]
+        self.assertNotIn("if", audit)
+        self.assertIn("gh release create", audit["run"])
+        self.assertLess(names.index("Record audit prerelease"),
+                        names.index("Copy verified digests and check stable"))
+
     def test_workflow_safety_contract(self):
         workflow = yaml.safe_load((ROOT / ".github/workflows/rollback-stable.yml").read_text())
         release = yaml.safe_load((ROOT / ".github/workflows/execute-release.yml").read_text())
